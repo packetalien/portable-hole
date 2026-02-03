@@ -1,0 +1,31 @@
+# Node / Electron
+node_modules/
+dist/
+dist-ssr/
+*.log
+*.pid
+
+# Vite / React
+*.local
+coverage/
+
+# SQLite
+/db/*.db
+/db/*.db-shm
+/db/*.db-wal
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+
+# macOS
+.DS_Store
+
+# Build artifacts
+/src/renderer/dist/
+/src/renderer/dist-renderer/
+
+# Environment files
+.env
+.env.*

@@ -1,0 +1,23 @@
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
+export default defineConfig({
+  root: path.join(__dirname, 'src/renderer'),
+  publicDir: path.join(__dirname, 'assets'),
+  base: './',
+  plugins: [react()],
+  build: {
+    outDir: 'dist',
+    emptyOutDir: true,
+    rollupOptions: {
+      input: path.join(__dirname, 'src/renderer/index.html'),
+    },
+  },
+  server: {
+    port: 5173,
+  },
+});
